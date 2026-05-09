@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Mac Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <!-- The Screen: Where the results show -->
+        <div class="display" id="screen">0</div>
+
+        <!-- The Button Grid: Like stalls in a market -->
+        <div class="button-grid">
+            <!-- Row 1: The Function Buttons -->
+            <button class="btn light-grey" onclick="clearScreen()">AC</button>
+            <button class="btn light-grey" onclick="changeSign()">+/-</button>
+            <button class="btn light-grey" onclick="makePercentage()">%</button>
+            <button class="btn orange" onclick="setOperator('/')">÷</button>
+            
+            <!-- Row 2 -->
+            <button class="btn dark-grey" onclick="pushNum('7')">7</button>
+            <button class="btn dark-grey" onclick="pushNum('8')">8</button>
+            <button class="btn dark-grey" onclick="pushNum('9')">9</button>
+            <button class="btn orange" onclick="setOperator('*')">×</button>
+
+            <!-- Row 3 -->
+            <button class="btn dark-grey" onclick="pushNum('4')">4</button>
+            <button class="btn dark-grey" onclick="pushNum('5')">5</button>
+            <button class="btn dark-grey" onclick="pushNum('6')">6</button>
+            <button class="btn orange" onclick="setOperator('-')">-</button>
+
+            <!-- Row 4 -->
+            <button class="btn dark-grey" onclick="pushNum('1')">1</button>
+            <button class="btn dark-grey" onclick="pushNum('2')">2</button>
+            <button class="btn dark-grey" onclick="pushNum('3')">3</button>
+            <button class="btn orange" onclick="setOperator('+')">+</button>
+
+            <!-- Row 5: The Big Zero and Equals -->
+            <button class="btn dark-grey zero" onclick="pushNum('0')">0</button>
+            <button class="btn dark-grey" onclick="pushNum('.')">.</button>
+            <button class="btn orange" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
